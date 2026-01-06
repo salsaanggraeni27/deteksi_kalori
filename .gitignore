@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model hasil training
+*.pt
+
+# YOLOv5 (repo eksternal)
+yolov5/
+
+# Dataset (kalau ada)
+datasets/
